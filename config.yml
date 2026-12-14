@@ -1,0 +1,16 @@
+symbol_yahoo: "GC=F"
+symbol_twelve: "XAU/USD"
+
+entry_low: 3738
+entry_high: 3742
+stop_loss: 3724
+tp1: 3775
+tp2: 3800
+invalidation: 3724
+
+max_risk_per_trade: "1%"
+max_daily_loss: "3%"
+min_rr: "1:1.5"
+
+timezone: "Asia/Jakarta"
+always_send_summary: true
